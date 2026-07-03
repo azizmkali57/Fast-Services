@@ -320,7 +320,7 @@ export default function ServicesPage() {
             </div>
           </div>
           <Link
-            href="tel:+919876543210"
+            href="tel:+919753695556"
             className="relative flex items-center gap-2 rounded-lg bg-accent px-6 py-3 text-sm font-bold text-white shadow-md transition-transform hover:scale-[1.03]"
           >
             <FaPhoneAlt size={13} /> Call Us Now

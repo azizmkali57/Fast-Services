@@ -7,6 +7,7 @@ import {
   FaCheckCircle,
   FaShieldAlt,
   FaWhatsapp,
+  FaMapMarkerAlt,
 } from "react-icons/fa";
 import {
   getServiceBySlug,
@@ -116,7 +117,7 @@ export default async function ServiceDetailPage({ params }) {
                 </Link>
 
                 <Link
-                  href="tel:+919876543210"
+                  href="tel:+919753695556"
                   className="rounded-xl border-2 border-primary px-8 py-4 text-center font-bold text-primary transition hover:bg-primary hover:text-white"
                 >
                   Call Technician
@@ -239,7 +240,7 @@ export default async function ServiceDetailPage({ params }) {
                 <span className="text-[11px] font-bold uppercase tracking-[0.2em] text-accent sm:text-xs">
                   Brands We Repair
                 </span>
-                <div className="mt-5 flex flex-wrap gap-3 sm:mt-6 sm:gap-4">
+                {/* <div className="mt-5 flex flex-wrap gap-3 sm:mt-6 sm:gap-4">
                   {service.brands.map((brand) => (
                     <span
                       key={brand}
@@ -248,7 +249,7 @@ export default async function ServiceDetailPage({ params }) {
                       {brand}
                     </span>
                   ))}
-                </div>
+                </div> */}
               </div>
             </div>
 
@@ -346,8 +347,26 @@ export default async function ServiceDetailPage({ params }) {
         </div>
       </section>
 
-      {/* ================= FAQ ================= */}
+      {/* ================= ABOUT THIS SERVICE IN INDORE ================= */}
       <section className="bg-slate-50 px-4 py-12 sm:py-16 lg:px-8 lg:py-24">
+        <div className="mx-auto max-w-4xl">
+          <div className="rounded-3xl border border-slate-200 bg-white p-7 shadow-sm sm:p-10">
+            <span className="inline-flex items-center gap-2 text-[11px] font-bold uppercase tracking-[0.2em] text-accent sm:text-xs">
+              <FaMapMarkerAlt size={12} />
+              Serving Indore
+            </span>
+            <h2 className="mt-3 text-2xl font-extrabold text-slate-900 sm:text-3xl">
+              {service.name} in Indore
+            </h2>
+            <p className="mt-4 text-sm leading-7 text-slate-600 sm:text-base sm:leading-8">
+              {service.about}
+            </p>
+          </div>
+        </div>
+      </section>
+
+      {/* ================= FAQ ================= */}
+      <section className="bg-white px-4 py-12 sm:py-16 lg:px-8 lg:py-24">
         <div className="mx-auto max-w-3xl">
           <div className="text-center">
             <span className="text-[11px] font-bold uppercase tracking-[0.2em] text-accent sm:text-xs">

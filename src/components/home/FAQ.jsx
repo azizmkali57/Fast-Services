@@ -108,7 +108,7 @@ export default function FAQ() {
                 Call Us Now
               </p>
               <p className="mt-1 whitespace-nowrap text-2xl font-extrabold leading-none text-accent">
-                +91 98765 43210
+                +91 97536 95556
               </p>
             </div>
 

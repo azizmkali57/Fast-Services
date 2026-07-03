@@ -29,26 +29,26 @@ const CONTACT_CARDS = [
   {
     icon: FaPhoneAlt,
     title: "Call Us",
-    lines: ["+91 98765 43210", "Mon - Sun, 8am - 9pm"],
-    href: "tel:+919876543210",
+    lines: ["+91 97536 95556", "Mon - Sun, 8am - 9pm"],
+    href: "tel:+919753695556",
   },
   {
     icon: FaEnvelope,
     title: "Email Us",
-    lines: ["info@fastservicecenter.com", "Replies within 24 hours"],
-    href: "mailto:info@fastservicecenter.com",
+    lines: ["allwork7389@gmail.com", "Replies within 24 hours"],
+    href: "mailto:allwork7389@gmail.com",
   },
   {
     icon: FaMapMarkerAlt,
     title: "Visit Us",
-    lines: ["123, Green Park, New Delhi", "Delhi - 110016"],
+    lines: ["145, Anurag Nagar, Near LIG Square, Indore, 452010"],
     href: "https://maps.google.com",
   },
   {
     icon: FaWhatsapp,
     title: "WhatsApp",
-    lines: ["+91 98765 43210", "Fastest response time"],
-    href: "https://wa.me/919876543210",
+    lines: ["+91 97536 95556", "Fastest response time"],
+    href: "https://wa.me/919753695556",
   },
 ];
 
@@ -80,7 +80,6 @@ export default function ContactPage() {
 
   const handleSubmit = (e) => {
     e.preventDefault();
-    // Hook this up to your API route / email service.
     setSubmitted(true);
   };
 
@@ -311,13 +310,13 @@ export default function ContactPage() {
             <div className="mt-10 border-t border-white/15 pt-8">
               <p className="text-sm font-bold">Prefer to talk right away?</p>
               <Link
-                href="tel:+919876543210"
+                href="tel:+919753695556"
                 className="mt-4 flex items-center justify-center gap-2 rounded-lg bg-white px-6 py-3 text-sm font-bold text-primary shadow-md transition-transform hover:scale-[1.02]"
               >
-                <FaPhoneAlt size={13} /> Call +91 98765 43210
+                <FaPhoneAlt size={13} /> Call +91 97536 95556
               </Link>
               <Link
-                href="https://wa.me/919876543210"
+                href="https://wa.me/919753695556"
                 className="mt-3 flex items-center justify-center gap-2 rounded-lg border border-white/30 px-6 py-3 text-sm font-bold text-white transition-colors hover:bg-white/10"
               >
                 <FaWhatsapp size={16} /> Chat on WhatsApp
@@ -328,28 +327,28 @@ export default function ContactPage() {
       </section>
 
       {/* ============ MAP ============ */}
-      <section className="bg-slate-50 px-4 py-14 lg:px-8">
+      {/* <section className="bg-slate-50 px-4 py-14 lg:px-8">
         <div className="mx-auto max-w-6xl">
           <div className="text-center">
             <span className="text-xs font-bold uppercase tracking-[0.2em] text-accent">
               Find Us
             </span>
             <h2 className="mt-3 font-display text-2xl font-extrabold tracking-tight text-slate-900 sm:text-3xl">
-              Our service hub in New Delhi
+              Our service hub in Indore
             </h2>
           </div>
 
           <div className="mt-8 overflow-hidden rounded-3xl shadow-lg ring-1 ring-slate-100">
             <iframe
               title="Fast Service Center location"
-              src="https://www.google.com/maps?q=Green+Park,New+Delhi,India&output=embed"
+              src="https://www.google.com/maps/search/145,+Anurag+Nagar,+Near+LIG+Square,+Indore,+452010/@22.7050154,75.8595061,14z/data=!3m1!4b1?entry=ttu&g_ep=EgoyMDI2MDYyOS4wIKXMDSoASAFQAw%3D%3D"
               className="h-72 w-full border-0 sm:h-96"
               loading="lazy"
               referrerPolicy="no-referrer-when-downgrade"
             />
           </div>
         </div>
-      </section>
+      </section> */}
 
       {/* ============ CTA BANNER ============ */}
       <section className="px-4 py-10 lg:px-8 lg:py-14">
@@ -367,7 +366,7 @@ export default function ContactPage() {
             </div>
           </div>
           <Link
-            href="tel:+919876543210"
+            href="tel:+919753695556"
             className="relative flex items-center gap-2 rounded-lg bg-accent px-6 py-3 text-sm font-bold text-white shadow-md transition-transform hover:scale-[1.03]"
           >
             <FaPhoneAlt size={13} /> Call Us Now
